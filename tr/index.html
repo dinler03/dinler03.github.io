@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dinler03: Linux ve Windows için küçük programlar</title>
+<meta name="description" content="dinler03&#x27;ün projeleri: sayfix, masat, belgegoz ve tufm3ctl. Linux ve Windows için Rust ile yazılmış, çevrimdışı çalışan araçlar.">
+<link rel="canonical" href="https://dinler03.github.io/tr/">
+<link rel="alternate" hreflang="en" href="https://dinler03.github.io/">
+<link rel="alternate" hreflang="tr" href="https://dinler03.github.io/tr/">
+<link rel="alternate" hreflang="x-default" href="https://dinler03.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="dinler03: Linux ve Windows için küçük programlar">
+<meta property="og:description" content="dinler03&#x27;ün projeleri: sayfix, masat, belgegoz ve tufm3ctl. Linux ve Windows için Rust ile yazılmış, çevrimdışı çalışan araçlar.">
+<meta property="og:url" content="https://dinler03.github.io/tr/">
+<meta property="og:image" content="https://dinler03.github.io/og-image-tr.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DINLER03(1) başlıklı bir kılavuz sayfası: Kendi işime yarayacak programlar yazıyorum ve başkalarının da işine yarar diye herkese açık yayımlıyorum.">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/DejaVuSansMono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<div class="page">
+<header class="runhead"><span>DINLER03(1)</span><span>Kullanıcı Komutları</span><span><a href="/" hreflang="en" lang="en">English</a></span></header>
+<main>
+<section aria-labelledby="s-name">
+<h2 id="s-name">AD</h2>
+<h1><b>dinler03</b></h1>
+</section>
+
+<section aria-labelledby="s-description">
+<h2 id="s-description">AÇIKLAMA</h2>
+<p>Kendi işime yarayacak programlar yazıyorum ve başkalarının da işine yarar diye herkese açık yayımlıyorum. Çoğu Rust ile yazıldı; Linux ve Windows&#x27;ta çalışıyor, internet bağlantısı istemiyor ve hiçbir yere veri göndermiyor.</p>
+</section>
+
+<section aria-labelledby="s-projects">
+<h2 id="s-projects">PROJELER</h2>
+<dl>
+<dt><a href="https://github.com/dinler03/sayfix"><b>sayfix</b></a></dt>
+<dd>
+<p>Windows ve Linux için tek dosyalık PDF araç takımı: birleştirme, bölme, imzalama, karartma, OCR, Word ve Excel&#x27;den PDF&#x27;e dönüştürme. 39 araç var; internete bağlanmaz, telemetri göndermez.</p>
+<p class="meta">Rust. Windows, Linux. Son güncelleme <time datetime="2026-12-17">2026-12-17</time>.</p>
+<details><summary>ekran görüntüsü</summary><img src="/img/sayfix.webp" width="960" height="635" alt="Sayfix ana ekranı, 39 araç beş grupta" loading="lazy"></details>
+</dd>
+<dt><a href="https://github.com/dinler03/masat"><b>masat</b></a></dt>
+<dd>
+<p>Mezbaha, kasap ve genel ticaret için ön muhasebe: fatura, cari hesap, stok, kasa-banka, çek-senet ve raporlar. Adını kasabın bıçak bileme çeliğinden alıyor. Verileriniz yalnızca kendi bilgisayarınızda kalır.</p>
+<p class="meta">Rust. Linux, Windows. Son güncelleme <time datetime="2026-12-17">2026-12-17</time>.</p>
+<details><summary>ekran görüntüsü</summary><img src="/img/masat.webp" width="960" height="600" alt="Masat ana paneli: günlük satış, kasa, banka bakiyeleri ve vadesi geçen ödemeler" loading="lazy"></details>
+</dd>
+<dt><a href="https://github.com/dinler03/belgegoz"><b>belgegoz</b></a></dt>
+<dd>
+<p>e-Fatura, e-Arşiv, e-İrsaliye, e-Müstahsil ve e-SMM XML dosyalarını GİB görünüm düzeninde açar ve PDF olarak kaydeder. Tek bir dosyayı da bütün bir klasörü de dönüştürebilir.</p>
+<p class="meta">Rust. Linux, Windows. Son güncelleme <time datetime="2026-12-17">2026-12-17</time>.</p>
+<details><summary>ekran görüntüsü</summary><img src="/img/belgegoz.webp" width="960" height="534" alt="BelgeGöz: solda belge listesi, sağda karekodlu bir e-fatura" loading="lazy"></details>
+</dd>
+<dt><a href="https://github.com/dinler03/tufm3ctl"><b>tufm3ctl</b></a> <span class="u">komut</span> [<span class="u">argümanlar</span>]</dt>
+<dd>
+<p>ASUS TUF Gaming M3 Gen II faresini Linux&#x27;ta ayarlar: DPI, yoklama hızı (polling rate), RGB ışıklar ve tuş atamaları. Fareyle doğrudan hidraw üzerinden konuşur; sürücü ya da arka planda çalışan bir servis gerektirmez.</p>
+<p class="meta">Rust. Linux. Son güncelleme <time datetime="2026-12-10">2026-12-10</time>.</p>
+<pre>tufm3ctl dpi 2 1200
+tufm3ctl led --mode static --color ff0000</pre>
+</dd>
+</dl>
+</section>
+
+<section aria-labelledby="s-history">
+<h2 id="s-history">GEÇMİŞ</h2>
+<dl>
+<dt><a href="https://github.com/dinler03/redly-android"><b>Redly</b></a> (arşivlendi)</dt>
+<dd>
+<p>Android için hesap gerektirmeyen, izleme yapmayan, salt okunur bir Reddit istemcisi. Reddit&#x27;in herkese açık JSON akışlarını kullanıyordu; Reddit bu akışları oturum açmamış uygulamalara kapatınca çalışmaz hâle geldi.</p>
+<p>kaangiray26/geddit-app projesinden çatallandı.</p>
+<p class="meta">Vue. Android. Son güncelleme <time datetime="2026-04-27">2026-04-27</time>.</p>
+</dd>
+</dl>
+</section>
+
+<section aria-labelledby="s-tools">
+<h2 id="s-tools">ARAÇLAR</h2>
+<p>Rust, egui, PDFium, Tesseract, SQLite, hidraw, udev, Vue, Capacitor.</p>
+</section>
+
+<section aria-labelledby="s-bugs">
+<h2 id="s-bugs">HATALAR</h2>
+<p>Projelerle ilgili sorular ve hata bildirimleri için: <a href="mailto:github.copy179@passinbox.com">github.copy179@passinbox.com</a></p>
+</section>
+
+<section aria-labelledby="s-see_also">
+<h2 id="s-see_also">AYRICA BAKINIZ</h2>
+<p><a href="https://github.com/dinler03">github.com/dinler03</a></p>
+</section>
+</main>
+<footer class="runfoot"><span>dinler03</span><span>Aralık 2026</span><span>DINLER03(1)</span></footer>
+</div>
+</body>
+</html>

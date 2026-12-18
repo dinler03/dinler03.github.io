@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dinler03: small programs for Linux and Windows</title>
+<meta name="description" content="Projects by dinler03: sayfix, masat, belgegoz and tufm3ctl. Offline tools written in Rust for Linux and Windows.">
+<link rel="canonical" href="https://dinler03.github.io/">
+<link rel="alternate" hreflang="en" href="https://dinler03.github.io/">
+<link rel="alternate" hreflang="tr" href="https://dinler03.github.io/tr/">
+<link rel="alternate" hreflang="x-default" href="https://dinler03.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="dinler03: small programs for Linux and Windows">
+<meta property="og:description" content="Projects by dinler03: sayfix, masat, belgegoz and tufm3ctl. Offline tools written in Rust for Linux and Windows.">
+<meta property="og:url" content="https://dinler03.github.io/">
+<meta property="og:image" content="https://dinler03.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A manual page titled DINLER03(1): I write programs for things I need myself, and publish them in case they are useful to someone else.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/DejaVuSansMono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<div class="page">
+<header class="runhead"><span>DINLER03(1)</span><span>User Commands</span><span><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a></span></header>
+<main>
+<section aria-labelledby="s-name">
+<h2 id="s-name">NAME</h2>
+<h1><b>dinler03</b></h1>
+</section>
+
+<section aria-labelledby="s-description">
+<h2 id="s-description">DESCRIPTION</h2>
+<p>I write programs for things I need myself, and publish them in case they are useful to someone else. Most are written in Rust, run on Linux and Windows, work without an internet connection and send no data anywhere.</p>
+</section>
+
+<section aria-labelledby="s-projects">
+<h2 id="s-projects">PROJECTS</h2>
+<dl>
+<dt><a href="https://github.com/dinler03/sayfix"><b>sayfix</b></a></dt>
+<dd>
+<p>PDF tools for Windows and Linux in a single file: merge, split, sign, redact, OCR, and convert Word and Excel files to PDF. 39 tools, no internet connection, no telemetry.</p>
+<p class="meta">Rust. Windows, Linux. Updated <time datetime="2026-12-17">2026-12-17</time>.</p>
+<details><summary>screenshot</summary><img src="/img/sayfix.webp" width="960" height="635" alt="Sayfix home screen with its 39 tools in five groups" loading="lazy"></details>
+</dd>
+<dt><a href="https://github.com/dinler03/masat"><b>masat</b></a></dt>
+<dd>
+<p>Bookkeeping for slaughterhouses, butchers and general trade: invoices, customer and supplier accounts, stock, cash and bank, cheques and promissory notes, reports. Named after the steel butchers use to sharpen their knives. Your data stays on your own computer.</p>
+<p class="meta">Rust. Linux, Windows. Updated <time datetime="2026-12-17">2026-12-17</time>.</p>
+<details><summary>screenshot</summary><img src="/img/masat.webp" width="960" height="600" alt="Masat dashboard with daily sales, cash, bank balances and overdue payments" loading="lazy"></details>
+</dd>
+<dt><a href="https://github.com/dinler03/belgegoz"><b>belgegoz</b></a></dt>
+<dd>
+<p>Opens Turkish e-invoice XML files (e-Fatura, e-Arşiv, e-İrsaliye, e-Müstahsil, e-SMM) in the GİB layout and saves them as PDF, one file or a whole folder at a time.</p>
+<p class="meta">Rust. Linux, Windows. Updated <time datetime="2026-12-17">2026-12-17</time>.</p>
+<details><summary>screenshot</summary><img src="/img/belgegoz.webp" width="960" height="534" alt="BelgeGöz with a list of documents on the left and an e-invoice with a QR code on the right" loading="lazy"></details>
+</dd>
+<dt><a href="https://github.com/dinler03/tufm3ctl"><b>tufm3ctl</b></a> <span class="u">command</span> [<span class="u">args</span>]</dt>
+<dd>
+<p>Configures the ASUS TUF Gaming M3 Gen II mouse on Linux: DPI, polling rate, RGB lighting and button mapping. It talks to the mouse directly over hidraw, so it needs no driver and no background service.</p>
+<p class="meta">Rust. Linux. Updated <time datetime="2026-12-10">2026-12-10</time>.</p>
+<pre>tufm3ctl dpi 2 1200
+tufm3ctl led --mode static --color ff0000</pre>
+</dd>
+</dl>
+</section>
+
+<section aria-labelledby="s-history">
+<h2 id="s-history">HISTORY</h2>
+<dl>
+<dt><a href="https://github.com/dinler03/redly-android"><b>Redly</b></a> (archived)</dt>
+<dd>
+<p>A read-only Reddit client for Android, with no account and no tracking. It read Reddit&#x27;s public JSON feeds, and stopped working when Reddit closed them to logged-out apps.</p>
+<p>Forked from kaangiray26/geddit-app.</p>
+<p class="meta">Vue. Android. Updated <time datetime="2026-04-27">2026-04-27</time>.</p>
+</dd>
+</dl>
+</section>
+
+<section aria-labelledby="s-tools">
+<h2 id="s-tools">TOOLS</h2>
+<p>Rust, egui, PDFium, Tesseract, SQLite, hidraw, udev, Vue, Capacitor.</p>
+</section>
+
+<section aria-labelledby="s-bugs">
+<h2 id="s-bugs">REPORTING BUGS</h2>
+<p>Questions about the projects and bug reports go to <a href="mailto:github.copy179@passinbox.com">github.copy179@passinbox.com</a>.</p>
+</section>
+
+<section aria-labelledby="s-see_also">
+<h2 id="s-see_also">SEE ALSO</h2>
+<p><a href="https://github.com/dinler03">github.com/dinler03</a></p>
+</section>
+</main>
+<footer class="runfoot"><span>dinler03</span><span>December 2026</span><span>DINLER03(1)</span></footer>
+</div>
+</body>
+</html>
